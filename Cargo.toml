@@ -1,0 +1,8 @@
+[package]
+name = "sw-isa-core"
+version = "0.1.0"
+edition = "2024"
+description = "Core ISA description traits: Architecture, address, endian, format, register"
+license = "MIT"
+
+[dependencies]
