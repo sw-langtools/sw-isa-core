@@ -20,5 +20,5 @@ fn address_unit_byte_size() {
 
 #[test]
 fn endian_variants_compile() {
-    let _ = [Endian::Big, Endian::Little, Endian::ByteStream];
+    let _ = [Endian::Big, Endian::Little];
 }
